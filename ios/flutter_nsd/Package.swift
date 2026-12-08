@@ -18,9 +18,6 @@ let package = Package(
             name: "flutter_nsd",
             dependencies: [
                 .product(name: "FlutterFramework", package: "FlutterFramework")
-            ],
-            cSettings: [
-                .headerSearchPath("include/flutter_nsd")
             ]
         )
     ]

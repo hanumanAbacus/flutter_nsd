@@ -98,3 +98,10 @@ public class SwiftFlutterNsdPlugin: NSObject, FlutterPlugin, NetServiceBrowserDe
         channel.invokeMethod("onServiceResolved", arguments: arguments)
     }
 }
+
+@objc(FlutterNsdPlugin)
+public class FlutterNsdPlugin: NSObject, FlutterPlugin {
+  public static func register(with registrar: FlutterPluginRegistrar) {
+    SwiftFlutterNsdPlugin.register(with: registrar)
+  }
+}
